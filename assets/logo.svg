@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">保险知识库 Logo</title>
+  <desc id="logoDesc">深蓝圆角方形徽章中，一枚青蓝渐变盾牌守护着一本打开的书，书页上方是一枚代表 AI 的琥珀色四角星。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#0E3458"/>
+      <stop offset="100%" stop-color="#123F66"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.24" cy="0.16" r="0.9">
+      <stop offset="0%" stop-color="#4CC9F0" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#4CC9F0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#4CC9F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5BE7D2"/>
+      <stop offset="52%" stop-color="#46B8F5"/>
+      <stop offset="100%" stop-color="#6C8CFF"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#15577A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0A2544" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="pageFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D9EAFB"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE9A6"/>
+      <stop offset="55%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+    <filter id="sparkGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 圆角底板 -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#glow)"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="none" stroke="#8AD8FF" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 网络节点 -->
+  <circle cx="220" cy="62" r="7.5" fill="#5BE7D2" fill-opacity="0.95"/>
+  <circle cx="36" cy="104" r="4.5" fill="#46B8F5" fill-opacity="0.85"/>
+  <circle cx="215" cy="190" r="4.5" fill="#6C8CFF" fill-opacity="0.8"/>
+  <path d="M211 68 L201 76" stroke="#5BE7D2" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M43 109 L52 116" stroke="#46B8F5" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 盾牌 -->
+  <path d="M128 27 L205 55 V122 C205 170 173 206 128 226 C83 206 51 170 51 122 V55 Z"
+        fill="#04172E" fill-opacity="0.35" transform="translate(0 5)"/>
+  <path d="M128 25 L207 54 V122 C207 172 174 209 128 229 C82 209 49 172 49 122 V54 Z"
+        fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M128 40 L195 64 V121 C195 162 168 194 128 212 C88 194 61 162 61 121 V64 Z"
+        fill="none" stroke="#A9E7FF" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- 打开的书 -->
+  <g>
+    <!-- 左页 -->
+    <path d="M128 101 C111 91 88 89 70 96 V164 C88 157 111 159 128 169 Z"
+          fill="url(#pageFill)"/>
+    <!-- 右页 -->
+    <path d="M128 101 C145 91 168 89 186 96 V164 C168 157 145 159 128 169 Z"
+          fill="url(#pageFill)" fill-opacity="0.94"/>
+    <!-- 书脊阴影 -->
+    <path d="M128 101 V169" stroke="#2B6CB0" stroke-opacity="0.32" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 行线 -->
+    <path d="M84 114 C97 111 110 112 120 117" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    <path d="M80 130 C95 127 109 128 120 133" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    <path d="M82 146 C96 143 110 144 120 149" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M136 117 C146 112 159 111 172 114" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    <path d="M136 133 C147 128 161 127 176 130" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    <path d="M136 149 C146 144 160 143 174 146" fill="none" stroke="#2F7EC4" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <!-- 底部书页高光 -->
+    <path d="M72 160 C89 154 111 156 126 165" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M184 160 C167 154 145 156 130 165" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/>
+  </g>
+
+  <!-- AI 四角星 -->
+  <g filter="url(#sparkGlow)">
+    <path d="M128 50 Q132.5 68.5 151 73 Q132.5 77.5 128 96 Q123.5 77.5 105 73 Q123.5 68.5 128 50 Z"
+          fill="url(#sparkFill)"/>
+  </g>
+  <circle cx="154" cy="54" r="3.2" fill="#FFE9A6"/>
+  <circle cx="102" cy="56" r="2.6" fill="#FFD166" fill-opacity="0.9"/>
+
+  <!-- 盾牌底部光点 -->
+  <circle cx="128" cy="198" r="3.5" fill="#5BE7D2" fill-opacity="0.9"/>
+</svg>
